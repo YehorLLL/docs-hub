@@ -23,3 +23,5 @@
 * [Mediloop AI: Enterprise Systems Specification](mediloop-ai-spec-2026.md)
 * [Agrello: Systems Architecture (2026)](agrello-spec-2026.md)
 * [Snoika: Systems Architecture (2026)](snoika-spec-2026.md)
+* [CrediLinq: Enterprise Systems Specification](credilinq-ai-spec-2026.md)
+* [Genigma: Enterprise Systems Specification](genigma-ai-spec-2026.md)
